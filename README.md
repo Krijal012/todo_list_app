@@ -1,4 +1,4 @@
-# tot_list_app
+# todo_list_app
 
 A new Flutter project.
 
