@@ -13,15 +13,15 @@ class TodoApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return BlocProvider(
+    return BlocProvider<TodoBloc>(
       create: (context) => TodoBloc(),
-
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         title: 'Todo List App',
 
         theme: ThemeData(
           useMaterial3: true,
+          fontFamily: 'Roboto',
           colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF163D2B)),
         ),
 
